@@ -14,6 +14,7 @@ My LeetCode solutions — synced automatically by LeetSync
 | [0128-longest-consecutive-sequence](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0136-single-number) |
 | [0204-count-primes](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0204-count-primes) |
+| [0682-baseball-game](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0682-baseball-game) |
 ## Binary Search
 |  |
 | ------- |
@@ -84,6 +85,7 @@ My LeetCode solutions — synced automatically by LeetSync
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0020-valid-parentheses) |
+| [0682-baseball-game](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0682-baseball-game) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -115,6 +117,7 @@ My LeetCode solutions — synced automatically by LeetSync
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0258-add-digits) |
+| [0682-baseball-game](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0682-baseball-game) |
 ## Euclidean Algorithm
 |  |
 | ------- |
