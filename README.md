@@ -42,6 +42,7 @@ My LeetCode solutions — synced automatically by LeetSync
 | [0001-two-sum](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0001-two-sum) |
 | [0128-longest-consecutive-sequence](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0128-longest-consecutive-sequence) |
 | [0383-ransom-note](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0383-ransom-note) |
+| [0771-jewels-and-stones](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0771-jewels-and-stones) |
 ## Newton's Method
 |  |
 | ------- |
@@ -77,6 +78,7 @@ My LeetCode solutions — synced automatically by LeetSync
 | ------- |
 | [0020-valid-parentheses](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0020-valid-parentheses) |
 | [0383-ransom-note](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0383-ransom-note) |
+| [0771-jewels-and-stones](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0771-jewels-and-stones) |
 ## Counting
 |  |
 | ------- |
