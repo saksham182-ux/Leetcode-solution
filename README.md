@@ -14,12 +14,14 @@ My LeetCode solutions — synced automatically by LeetSync
 | [0128-longest-consecutive-sequence](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0136-single-number) |
 | [0204-count-primes](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0268-missing-number) |
 | [0682-baseball-game](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0682-baseball-game) |
 ## Binary Search
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0069-sqrtx) |
+| [0268-missing-number](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0268-missing-number) |
 ## Math
 |  |
 | ------- |
@@ -30,6 +32,7 @@ My LeetCode solutions — synced automatically by LeetSync
 | [0204-count-primes](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0258-add-digits) |
+| [0268-missing-number](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0342-power-of-four) |
 | [2427-number-of-common-factors](https://github.com/saksham182-ux/Leetcode-solution/tree/master/2427-number-of-common-factors) |
@@ -41,6 +44,7 @@ My LeetCode solutions — synced automatically by LeetSync
 | ------- |
 | [0001-two-sum](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0001-two-sum) |
 | [0128-longest-consecutive-sequence](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0128-longest-consecutive-sequence) |
+| [0268-missing-number](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0268-missing-number) |
 | [0383-ransom-note](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0383-ransom-note) |
 | [0771-jewels-and-stones](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0771-jewels-and-stones) |
 ## Newton's Method
@@ -62,6 +66,7 @@ My LeetCode solutions — synced automatically by LeetSync
 | ------- |
 | [0136-single-number](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0342-power-of-four) |
 ## Recursion
 |  |
@@ -153,4 +158,8 @@ My LeetCode solutions — synced automatically by LeetSync
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
