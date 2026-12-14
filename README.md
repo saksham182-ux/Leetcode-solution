@@ -84,6 +84,7 @@ My LeetCode solutions — synced automatically by LeetSync
 | [0020-valid-parentheses](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0383-ransom-note](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0383-ransom-note) |
+| [0680-valid-palindrome-ii](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0680-valid-palindrome-ii) |
 | [0771-jewels-and-stones](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0771-jewels-and-stones) |
 ## Counting
 |  |
@@ -142,6 +143,7 @@ My LeetCode solutions — synced automatically by LeetSync
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0680-valid-palindrome-ii](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0680-valid-palindrome-ii) |
 ## String Matching
 |  |
 | ------- |
@@ -162,4 +164,8 @@ My LeetCode solutions — synced automatically by LeetSync
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0268-missing-number) |
+## Greedy
+|  |
+| ------- |
+| [0680-valid-palindrome-ii](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0680-valid-palindrome-ii) |
 <!---LeetCode Topics End-->
