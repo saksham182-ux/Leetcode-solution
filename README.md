@@ -15,6 +15,7 @@ My LeetCode solutions — synced automatically by LeetSync
 | [0136-single-number](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0136-single-number) |
 | [0204-count-primes](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0268-missing-number) |
+| [0605-can-place-flowers](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0605-can-place-flowers) |
 | [0682-baseball-game](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0682-baseball-game) |
 ## Binary Search
 |  |
@@ -167,5 +168,6 @@ My LeetCode solutions — synced automatically by LeetSync
 ## Greedy
 |  |
 | ------- |
+| [0605-can-place-flowers](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0605-can-place-flowers) |
 | [0680-valid-palindrome-ii](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0680-valid-palindrome-ii) |
 <!---LeetCode Topics End-->
