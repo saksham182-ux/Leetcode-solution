@@ -88,6 +88,7 @@ My LeetCode solutions — synced automatically by LeetSync
 | [0383-ransom-note](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0383-ransom-note) |
 | [0680-valid-palindrome-ii](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0680-valid-palindrome-ii) |
 | [0771-jewels-and-stones](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0771-jewels-and-stones) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/saksham182-ux/Leetcode-solution/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Counting
 |  |
 | ------- |
@@ -97,6 +98,7 @@ My LeetCode solutions — synced automatically by LeetSync
 | ------- |
 | [0020-valid-parentheses](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0020-valid-parentheses) |
 | [0682-baseball-game](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0682-baseball-game) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/saksham182-ux/Leetcode-solution/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Bracket Sequences
 |  |
 | ------- |
