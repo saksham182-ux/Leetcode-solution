@@ -10,6 +10,7 @@ public:
                 if(left && right){
                     flowerbed[i]=1;
                     count++;
+                    if(count >=n) return true;
                 }
             }
         }
