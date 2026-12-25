@@ -37,6 +37,7 @@ My LeetCode solutions — synced automatically by LeetSync
 | [0326-power-of-three](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0342-power-of-four) |
 | [0728-self-dividing-numbers](https://github.com/saksham182-ux/Leetcode-solution/tree/master/0728-self-dividing-numbers) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/saksham182-ux/Leetcode-solution/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [2427-number-of-common-factors](https://github.com/saksham182-ux/Leetcode-solution/tree/master/2427-number-of-common-factors) |
 | [2469-convert-the-temperature](https://github.com/saksham182-ux/Leetcode-solution/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/saksham182-ux/Leetcode-solution/tree/master/2520-count-the-digits-that-divide-a-number) |
